@@ -1,0 +1,206 @@
+/* ===== Global ===== */
+body {
+    margin: 0;
+    font-family: "Georgia", "Times New Roman", serif;
+    background-color: #f7f5f1; /* softer background */
+    color: #3f2a22;
+    line-height: 1.6;
+}
+
+/* ===== Navigation ===== */
+nav {
+    background-color: #3f2a22;
+    padding: 14px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 18px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+nav ul li a:hover {
+    color: #e6d3b1;
+}
+
+/* ===== Header ===== */
+header {
+    background-image: url("images/header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    padding: 130px 20px;
+    position: relative;
+}
+
+/* Remove background boxes */
+header h1,
+header p {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    color: white;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+header h1 {
+    font-size: 2.6em; /* smaller */
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-style: italic;
+    font-size: 1.05em;
+    opacity: 0.95;
+}
+
+/* ===== Header Button ===== */
+.header-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 34px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #3f2a22;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.header-btn:hover {
+    background-color: #3f2a22;
+    color: white;
+}
+
+/* ===== Sections ===== */
+section {
+    padding: 50px 14%;
+    margin: 25px 0;
+}
+
+section h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #c9b08a;
+    display: inline-block;
+}
+
+/* ===== Library ===== */
+#library {
+    background-color: #ffffff;
+    border-left: 5px solid #c9b08a;
+}
+
+
+
+/* ===== Catalog ===== */
+#catalog {
+    background-color: #f3eee6;
+    padding: 60px 14%;
+}
+
+/* Grid: 3 columns, 2 rows */
+#catalog .catalog-track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* ===== Book Card ===== */
+#catalog .book-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Book cover */
+#catalog .book-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Text */
+#catalog .book-card h3 {
+    font-size: 1em;
+    margin: 6px 0 4px;
+    color: #3f2a22;
+}
+
+#catalog .book-card p {
+    font-size: 0.9em;
+    margin: 0;
+    color: #6b4a3a;
+}
+
+#catalog .book-card span {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.8em;
+    font-style: italic;
+    color: #9c7c5a;
+}
+
+/* Hover effect */
+#catalog .book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ===== Book of the Month ===== */
+#book-month {
+    background-color: #f1e8d8;
+    border-left: 6px solid #3f2a22;
+}
+
+#book-month p {
+    font-size: 1em;
+}
+
+/* ===== About ===== */
+#about {
+    background-color: #ffffff;
+    text-align: left;
+}
+
+/* ===== Contact ===== */
+#contact {
+    background-color: #f3eee6;
+}
+
+#contact a {
+    color: #3f2a22;
+    font-weight: bold;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #3f2a22;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.85em;
+}
+
